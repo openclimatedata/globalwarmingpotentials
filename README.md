@@ -11,6 +11,10 @@ Global warming potentials of greenhouse gases.
 
 ## GWP metrics included in this repository
 
+The AR6 values follow Table 7.SM.7 as corrected in the
+[IPCC errata](https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf)
+of 7 October 2025. The linked CSV file in chrisroadmap/ar6 predates the errata.
+
 ### 100-year-GWP from IPCC reports
 
 - Second Assessment Report (SAR) - **SARGWP100**
